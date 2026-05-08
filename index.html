@@ -24,10 +24,10 @@
     --warn: #b8860b;
     --inter: 'Inter', system-ui, sans-serif;
   }
- 
+
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
- 
+
   body {
     font-family: var(--inter);
     background: var(--white);
@@ -35,7 +35,7 @@
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
   }
- 
+
   /* ── NAV ── */
   .s-nav {
     background: var(--green);
@@ -48,14 +48,14 @@
     top: 0;
     z-index: 100;
   }
- 
+
   .s-nav-logo {
     display: flex;
     align-items: center;
     gap: 10px;
     text-decoration: none;
   }
- 
+
   .s-nav-logo-mark {
     width: 32px;
     height: 32px;
@@ -68,14 +68,14 @@
     font-weight: 700;
     color: var(--green);
   }
- 
+
   .s-nav-logo-text {
     font-size: 16px;
     font-weight: 600;
     color: var(--white);
     letter-spacing: -0.3px;
   }
- 
+
   .s-nav-back {
     font-size: 13px;
     font-weight: 400;
@@ -83,16 +83,16 @@
     text-decoration: none;
     transition: color 0.2s;
   }
- 
+
   .s-nav-back:hover { color: var(--white); }
- 
+
   /* ── HERO ── */
   .s-hero {
     background: var(--green);
     padding: 72px 56px 80px;
     text-align: center;
   }
- 
+
   .s-hero-eyebrow {
     font-size: 11px;
     font-weight: 500;
@@ -102,7 +102,7 @@
     margin-bottom: 20px;
     opacity: 0.85;
   }
- 
+
   .s-hero-title {
     font-size: clamp(36px, 5vw, 56px);
     font-weight: 300;
@@ -114,7 +114,7 @@
     margin-left: auto;
     margin-right: auto;
   }
- 
+
   .s-hero-sub {
     font-size: 16px;
     font-weight: 300;
@@ -123,7 +123,7 @@
     max-width: 560px;
     margin: 0 auto 40px;
   }
- 
+
   /* TRUST BAR */
   .s-trust {
     display: flex;
@@ -135,7 +135,7 @@
     padding-top: 32px;
     margin-top: 48px;
   }
- 
+
   .s-trust-item {
     font-size: 12px;
     font-weight: 400;
@@ -145,16 +145,16 @@
     line-height: 1.4;
     text-align: center;
   }
- 
+
   .s-trust-item:last-child { border-right: none; }
- 
+
   /* ── FORM CONTAINER ── */
   .s-form-wrap {
     max-width: 760px;
     margin: 0 auto;
     padding: 64px 24px 80px;
   }
- 
+
   /* PROGRESS */
   .s-progress-bar {
     height: 2px;
@@ -163,19 +163,19 @@
     margin-bottom: 48px;
     overflow: hidden;
   }
- 
+
   .s-progress-fill {
     height: 100%;
     background: var(--green);
     border-radius: 1px;
     transition: width 0.5s cubic-bezier(0.22,1,0.36,1);
   }
- 
+
   /* SECTION HEADER */
   .s-section-header {
     margin-bottom: 32px;
   }
- 
+
   .s-section-num {
     font-size: 10px;
     font-weight: 600;
@@ -185,7 +185,7 @@
     opacity: 0.6;
     margin-bottom: 8px;
   }
- 
+
   .s-section-title {
     font-size: 26px;
     font-weight: 300;
@@ -193,14 +193,14 @@
     letter-spacing: -0.5px;
     margin-bottom: 6px;
   }
- 
+
   .s-section-sub {
     font-size: 14px;
     font-weight: 300;
     color: var(--text-light);
     line-height: 1.6;
   }
- 
+
   /* FIELDS */
   .s-fields {
     display: flex;
@@ -208,13 +208,13 @@
     gap: 24px;
     margin-bottom: 40px;
   }
- 
+
   .s-field-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
   }
- 
+
   @media (max-width: 600px) {
     .s-field-row { grid-template-columns: 1fr; }
     .s-nav { padding: 0 24px; }
@@ -222,22 +222,22 @@
     .s-trust-item { padding: 8px 16px; border-right: none; border-bottom: 1px solid rgba(255,255,255,0.1); }
     .s-trust-item:last-child { border-bottom: none; }
   }
- 
+
   .s-field {
     display: flex;
     flex-direction: column;
     gap: 7px;
   }
- 
+
   .s-field.full { grid-column: 1 / -1; }
- 
+
   .s-label {
     font-size: 12px;
     font-weight: 500;
     color: var(--text-mid);
     letter-spacing: 0.2px;
   }
- 
+
   .s-input, .s-select, .s-textarea {
     background: var(--white);
     border: 1px solid var(--border);
@@ -252,12 +252,12 @@
     width: 100%;
     appearance: none;
   }
- 
+
   .s-input:focus, .s-select:focus, .s-textarea:focus {
     border-color: var(--green);
     box-shadow: 0 0 0 3px rgba(30,58,43,0.08);
   }
- 
+
   .s-select {
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%238a8a8a' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
@@ -265,19 +265,19 @@
     padding-right: 40px;
     cursor: pointer;
   }
- 
+
   .s-textarea {
     resize: vertical;
     min-height: 96px;
     line-height: 1.6;
   }
- 
+
   .s-hint {
     font-size: 11px;
     color: var(--text-light);
     line-height: 1.5;
   }
- 
+
   /* CONTACT FIELDS */
   .s-contact-note {
     background: var(--cream);
@@ -288,14 +288,14 @@
     line-height: 1.6;
     margin-bottom: 24px;
   }
- 
+
   /* DIVIDER */
   .s-divider {
     height: 1px;
     background: var(--divider);
     margin: 40px 0;
   }
- 
+
   /* NAV BUTTONS */
   .s-form-nav {
     display: flex;
@@ -303,7 +303,7 @@
     justify-content: space-between;
     padding-top: 8px;
   }
- 
+
   .s-btn-back {
     background: transparent;
     border: 1px solid var(--border);
@@ -316,9 +316,9 @@
     cursor: pointer;
     transition: border-color 0.2s, color 0.2s;
   }
- 
+
   .s-btn-back:hover { border-color: var(--green); color: var(--green); }
- 
+
   .s-btn-next {
     background: var(--green);
     color: var(--white);
@@ -332,16 +332,16 @@
     transition: background 0.2s, transform 0.1s;
     letter-spacing: 0.1px;
   }
- 
+
   .s-btn-next:hover { background: var(--green-mid); }
   .s-btn-next:active { transform: scale(0.99); }
   .s-btn-next:disabled { opacity: 0.45; cursor: not-allowed; }
- 
+
   .s-step-note {
     font-size: 12px;
     color: var(--text-light);
   }
- 
+
   /* ── LOADING ── */
   .s-loading {
     min-height: 60vh;
@@ -353,7 +353,7 @@
     padding: 80px 24px;
     text-align: center;
   }
- 
+
   .s-loading-icon {
     width: 48px;
     height: 48px;
@@ -362,37 +362,37 @@
     border-radius: 50%;
     animation: siterraSpinner 0.8s linear infinite;
   }
- 
+
   .s-loading-title {
     font-size: 22px;
     font-weight: 300;
     color: var(--text);
     letter-spacing: -0.3px;
   }
- 
+
   .s-loading-sub {
     font-size: 14px;
     color: var(--text-light);
     max-width: 360px;
     line-height: 1.65;
   }
- 
+
   .s-loading-step {
     font-size: 12px;
     color: var(--green);
     letter-spacing: 0.5px;
     animation: siterraPulse 1.4s ease-in-out infinite;
   }
- 
+
   /* ── RESULTS PAGE ── */
   .s-results { background: var(--white); }
- 
+
   /* RESULTS HERO */
   .s-results-hero {
     background: var(--green);
     padding: 56px 56px 60px;
   }
- 
+
   .s-results-eyebrow {
     font-size: 10px;
     font-weight: 600;
@@ -402,7 +402,7 @@
     opacity: 0.8;
     margin-bottom: 12px;
   }
- 
+
   .s-results-title {
     font-size: clamp(24px, 4vw, 36px);
     font-weight: 300;
@@ -410,20 +410,20 @@
     letter-spacing: -0.5px;
     margin-bottom: 6px;
   }
- 
+
   .s-results-address {
     font-size: 14px;
     color: rgba(255,255,255,0.5);
     margin-bottom: 32px;
   }
- 
+
   /* SIGNAL CHIPS */
   .s-signal-row {
     display: flex;
     gap: 12px;
     flex-wrap: wrap;
   }
- 
+
   .s-signal-chip {
     background: rgba(255,255,255,0.07);
     border: 1px solid rgba(255,255,255,0.12);
@@ -431,7 +431,7 @@
     padding: 16px 24px;
     min-width: 160px;
   }
- 
+
   .s-signal-chip-label {
     font-size: 10px;
     font-weight: 500;
@@ -440,29 +440,29 @@
     color: rgba(255,255,255,0.4);
     margin-bottom: 6px;
   }
- 
+
   .s-signal-chip-val {
     font-size: 18px;
     font-weight: 500;
     color: var(--white);
     letter-spacing: -0.3px;
   }
- 
+
   /* RESULTS BODY */
   .s-results-body {
     max-width: 840px;
     margin: 0 auto;
     padding: 0 24px 80px;
   }
- 
+
   /* RESULT SECTION */
   .s-rsection {
     padding: 48px 0;
     border-bottom: 1px solid var(--divider);
   }
- 
+
   .s-rsection:last-of-type { border-bottom: none; }
- 
+
   .s-rsection-num {
     font-size: 10px;
     font-weight: 600;
@@ -472,7 +472,7 @@
     opacity: 0.55;
     margin-bottom: 6px;
   }
- 
+
   .s-rsection-title {
     font-size: 20px;
     font-weight: 400;
@@ -480,14 +480,14 @@
     letter-spacing: -0.3px;
     margin-bottom: 16px;
   }
- 
+
   .s-rsection-body {
     font-size: 15px;
     font-weight: 300;
     color: var(--text-mid);
     line-height: 1.8;
   }
- 
+
   /* CONSTRAINT CARDS */
   .s-cards {
     display: grid;
@@ -495,20 +495,20 @@
     gap: 14px;
     margin-top: 20px;
   }
- 
+
   .s-card {
     background: var(--cream);
     border: 1px solid var(--divider);
     border-radius: 8px;
     padding: 20px 22px;
   }
- 
+
   .s-card-icon {
     font-size: 18px;
     margin-bottom: 10px;
     display: block;
   }
- 
+
   .s-card-title {
     font-size: 13px;
     font-weight: 500;
@@ -516,14 +516,14 @@
     margin-bottom: 5px;
     line-height: 1.4;
   }
- 
+
   .s-card-body {
     font-size: 12px;
     font-weight: 300;
     color: var(--text-light);
     line-height: 1.6;
   }
- 
+
   /* TIMELINE */
   .s-timeline {
     margin-top: 24px;
@@ -531,16 +531,16 @@
     flex-direction: column;
     gap: 0;
   }
- 
+
   .s-timeline-item {
     display: flex;
     gap: 20px;
     padding-bottom: 28px;
     position: relative;
   }
- 
+
   .s-timeline-item:last-child { padding-bottom: 0; }
- 
+
   .s-timeline-left {
     display: flex;
     flex-direction: column;
@@ -548,7 +548,7 @@
     flex-shrink: 0;
     width: 32px;
   }
- 
+
   .s-timeline-dot {
     width: 10px;
     height: 10px;
@@ -559,25 +559,25 @@
     flex-shrink: 0;
     margin-top: 4px;
   }
- 
+
   .s-timeline-line {
     width: 1px;
     flex: 1;
     background: var(--divider);
     margin-top: 6px;
   }
- 
+
   .s-timeline-item:last-child .s-timeline-line { display: none; }
- 
+
   .s-timeline-content {}
- 
+
   .s-timeline-phase {
     font-size: 14px;
     font-weight: 500;
     color: var(--text);
     margin-bottom: 3px;
   }
- 
+
   .s-timeline-duration {
     display: inline-block;
     font-size: 11px;
@@ -588,14 +588,14 @@
     border-radius: 4px;
     margin-bottom: 6px;
   }
- 
+
   .s-timeline-desc {
     font-size: 13px;
     font-weight: 300;
     color: var(--text-light);
     line-height: 1.6;
   }
- 
+
   /* INFRA GRID */
   .s-infra-grid {
     display: grid;
@@ -603,16 +603,16 @@
     gap: 16px;
     margin-top: 20px;
   }
- 
+
   @media (max-width: 560px) { .s-infra-grid { grid-template-columns: 1fr; } }
- 
+
   .s-infra-item {
     background: var(--cream);
     border: 1px solid var(--divider);
     border-radius: 8px;
     padding: 20px 22px;
   }
- 
+
   .s-infra-label {
     font-size: 10px;
     font-weight: 600;
@@ -622,21 +622,21 @@
     opacity: 0.6;
     margin-bottom: 8px;
   }
- 
+
   .s-infra-status {
     font-size: 13px;
     font-weight: 500;
     color: var(--text);
     margin-bottom: 5px;
   }
- 
+
   .s-infra-body {
     font-size: 12px;
     font-weight: 300;
     color: var(--text-light);
     line-height: 1.6;
   }
- 
+
   /* NEXT STEPS */
   .s-steps-list {
     display: flex;
@@ -644,7 +644,7 @@
     gap: 12px;
     margin-top: 20px;
   }
- 
+
   .s-step-item {
     display: flex;
     align-items: flex-start;
@@ -654,7 +654,7 @@
     border: 1px solid var(--divider);
     border-radius: 8px;
   }
- 
+
   .s-step-num {
     width: 26px;
     height: 26px;
@@ -669,30 +669,30 @@
     flex-shrink: 0;
     margin-top: 1px;
   }
- 
+
   .s-step-content {}
- 
+
   .s-step-title {
     font-size: 14px;
     font-weight: 500;
     color: var(--text);
     margin-bottom: 3px;
   }
- 
+
   .s-step-desc {
     font-size: 13px;
     font-weight: 300;
     color: var(--text-light);
     line-height: 1.6;
   }
- 
+
   /* CTA SECTION */
   .s-cta-section {
     background: var(--green);
     padding: 64px 56px;
     text-align: center;
   }
- 
+
   .s-cta-eyebrow {
     font-size: 10px;
     font-weight: 600;
@@ -702,7 +702,7 @@
     opacity: 0.8;
     margin-bottom: 16px;
   }
- 
+
   .s-cta-title {
     font-size: clamp(24px, 4vw, 36px);
     font-weight: 300;
@@ -713,7 +713,7 @@
     margin-left: auto;
     margin-right: auto;
   }
- 
+
   .s-cta-body {
     font-size: 15px;
     font-weight: 300;
@@ -722,7 +722,7 @@
     max-width: 520px;
     margin: 0 auto 36px;
   }
- 
+
   .s-cta-btn {
     display: inline-block;
     background: var(--white);
@@ -738,16 +738,16 @@
     transition: background 0.2s, transform 0.1s;
     letter-spacing: 0.1px;
   }
- 
+
   .s-cta-btn:hover { background: var(--cream); }
   .s-cta-btn:active { transform: scale(0.99); }
- 
+
   .s-cta-note {
     margin-top: 20px;
     font-size: 12px;
     color: rgba(255,255,255,0.3);
   }
- 
+
   /* FOOTER */
   .s-footer {
     background: var(--green);
@@ -757,29 +757,29 @@
     align-items: center;
     justify-content: space-between;
   }
- 
+
   .s-footer-logo {
     font-size: 14px;
     font-weight: 600;
     color: rgba(255,255,255,0.5);
     letter-spacing: -0.2px;
   }
- 
+
   .s-footer-note {
     font-size: 12px;
     color: rgba(255,255,255,0.25);
   }
- 
+
   /* ANIMATIONS */
   @keyframes siterraSpinner { to { transform: rotate(360deg); } }
   @keyframes siterraPulse { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
   @keyframes siterraFadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
- 
+
   .s-fade-up { animation: siterraFadeUp 0.5s ease forwards; }
 </style>
 </head>
 <body>
- 
+
 <!-- NAV -->
 <nav class="s-nav">
   <a href="https://siterra.co" class="s-nav-logo">
@@ -788,15 +788,16 @@
   </a>
   <a href="https://siterra.co" class="s-nav-back">← Back to siterra.co</a>
 </nav>
- 
+
 <div id="siterra-root"></div>
- 
+
 <script>
+(function() {
 // ── CONFIG ────────────────────────────────────────────────────────────────────
-const ANTHROPIC_KEY = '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';
+const ANTHROPIC_KEY = 'YOUR_ANTHROPIC_KEY_HERE';
 // Replace above with your key from console.anthropic.com
 // For production: use a Railway backend instead (see docs)
- 
+
 const LOADING_STEPS = [
   'Analyzing site conditions...',
   'Evaluating zoning and entitlement pathway...',
@@ -807,13 +808,13 @@ const LOADING_STEPS = [
   'Generating feasibility signal...',
   'Preparing your assessment...',
 ];
- 
+
 // ── STATE ─────────────────────────────────────────────────────────────────────
 let currentStep = 'landing';
 let loadingInterval = null;
 let loadingIdx = 0;
 let report = null;
- 
+
 let formData = {
   // Contact
   firstName: '', lastName: '', email: '', organization: '', role: '',
@@ -828,9 +829,9 @@ let formData = {
   // Section 5 - Infrastructure
   powerProximity: '', utilityConstraints: '', waterConsiderations: '',
 };
- 
+
 function set(k, v) { formData[k] = v; }
- 
+
 // ── RENDER ENGINE ─────────────────────────────────────────────────────────────
 function render() {
   const root = document.getElementById('siterra-root');
@@ -844,12 +845,12 @@ function render() {
   else if (currentStep === 'results') root.innerHTML = renderResults();
   attachHandlers();
 }
- 
+
 function progressWidth() {
   const map = { 'form-1': 20, 'form-2': 40, 'form-3': 60, 'form-4': 80, 'form-5': 95 };
   return map[currentStep] || 0;
 }
- 
+
 // ── LANDING PAGE ──────────────────────────────────────────────────────────────
 function renderLanding() {
   return `
@@ -884,7 +885,7 @@ function renderLanding() {
     </div>
     ${renderFooter()}`;
 }
- 
+
 // ── FORM STEPS ────────────────────────────────────────────────────────────────
 function formShell(content, stepNum, totalSteps, backStep, label) {
   return `
@@ -894,7 +895,7 @@ function formShell(content, stepNum, totalSteps, backStep, label) {
     </div>
     ${renderFooter()}`;
 }
- 
+
 function renderForm1() {
   return formShell(`
     <div class="s-section-header">
@@ -944,7 +945,7 @@ function renderForm1() {
     </div>
   `);
 }
- 
+
 function renderForm2() {
   return formShell(`
     <div class="s-section-header">
@@ -1007,7 +1008,7 @@ function renderForm2() {
     </div>
   `);
 }
- 
+
 function renderForm3() {
   return formShell(`
     <div class="s-section-header">
@@ -1051,10 +1052,10 @@ function renderForm3() {
           <option value="Exploratory / no defined timeline" ${formData.projectTimeline==='Exploratory / no defined timeline'?'selected':''}>Exploratory — no defined timeline</option>
         </select>
       </div>
- 
+
       <div class="s-divider"></div>
       <div style="font-size:13px;font-weight:500;color:var(--text);margin-bottom:-8px">Land use context</div>
- 
+
       <div class="s-field">
         <label class="s-label">Current Zoning Designation (if known)</label>
         <input class="s-input" id="f-zoning" type="text" placeholder="e.g. M-2 Heavy Industrial, I-1, Agricultural, Unknown" value="${formData.currentZoning}" />
@@ -1091,7 +1092,7 @@ function renderForm3() {
     </div>
   `);
 }
- 
+
 function renderForm4() {
   return formShell(`
     <div class="s-section-header">
@@ -1144,7 +1145,7 @@ function renderForm4() {
     </div>
   `);
 }
- 
+
 function renderForm5() {
   return formShell(`
     <div class="s-section-header">
@@ -1183,7 +1184,7 @@ function renderForm5() {
           <option value="Unknown" ${formData.waterConsiderations==='Unknown'?'selected':''}>Unknown</option>
         </select>
       </div>
- 
+
       <div style="background:var(--cream);border:1px solid var(--divider);border-radius:8px;padding:20px 24px">
         <div style="font-size:12px;font-weight:500;color:var(--text);margin-bottom:10px">You're about to receive</div>
         ${['Feasibility signal with key characteristics','Specific constraints identified for this site','Likely approval pathway and timeline estimate','Infrastructure readiness summary','Stakeholder and political risk assessment','Recommended next steps to advance or de-risk'].map(item => `
@@ -1200,7 +1201,7 @@ function renderForm5() {
     </div>
   `);
 }
- 
+
 // ── LOADING ───────────────────────────────────────────────────────────────────
 function renderLoading() {
   return `
@@ -1212,21 +1213,21 @@ function renderLoading() {
     </div>
     ${renderFooter()}`;
 }
- 
+
 // ── RESULTS ───────────────────────────────────────────────────────────────────
 function renderResults() {
   const r = report;
   if (!r) return '<div style="padding:80px;text-align:center;color:#8a8a8a">No results available.</div>';
- 
+
   const signalColor = r.overallSignal === 'Positive' ? '#2a7a4f' : r.overallSignal === 'Conditional' ? '#b8860b' : '#c0392b';
- 
+
   const constraintCards = (r.keyConstraints || []).map(c => `
     <div class="s-card">
       <span class="s-card-icon">${c.icon || '⚠'}</span>
       <div class="s-card-title">${c.title}</div>
       <div class="s-card-body">${c.description}</div>
     </div>`).join('');
- 
+
   const timelineItems = (r.approvalPathway?.phases || []).map((p, i) => `
     <div class="s-timeline-item">
       <div class="s-timeline-left">
@@ -1239,14 +1240,14 @@ function renderResults() {
         <div class="s-timeline-desc">${p.description}</div>
       </div>
     </div>`).join('');
- 
+
   const infraItems = (r.infrastructureReadiness || []).map(item => `
     <div class="s-infra-item">
       <div class="s-infra-label">${item.category}</div>
       <div class="s-infra-status">${item.status}</div>
       <div class="s-infra-body">${item.detail}</div>
     </div>`).join('');
- 
+
   const nextSteps = (r.recommendedNextSteps || []).map((step, i) => `
     <div class="s-step-item">
       <div class="s-step-num">${i + 1}</div>
@@ -1255,10 +1256,10 @@ function renderResults() {
         <div class="s-step-desc">${step.rationale}</div>
       </div>
     </div>`).join('');
- 
+
   return `
     <div class="s-results s-fade-up">
- 
+
       <!-- RESULTS HERO -->
       <div class="s-results-hero">
         <div class="s-results-eyebrow">Assessment Complete · ${new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}</div>
@@ -1279,17 +1280,17 @@ function renderResults() {
           </div>
         </div>
       </div>
- 
+
       <!-- RESULTS BODY -->
       <div class="s-results-body">
- 
+
         <!-- SECTION 1: FEASIBILITY SIGNAL -->
         <div class="s-rsection">
           <div class="s-rsection-num">Section 1</div>
           <h2 class="s-rsection-title">Feasibility Signal</h2>
           <div class="s-rsection-body">${r.feasibilitySignal || ''}</div>
         </div>
- 
+
         <!-- SECTION 2: KEY CONSTRAINTS -->
         <div class="s-rsection">
           <div class="s-rsection-num">Section 2</div>
@@ -1297,7 +1298,7 @@ function renderResults() {
           <div class="s-rsection-body" style="margin-bottom:8px">${r.constraintsSummary || ''}</div>
           <div class="s-cards">${constraintCards}</div>
         </div>
- 
+
         <!-- SECTION 3: APPROVAL PATHWAY -->
         <div class="s-rsection">
           <div class="s-rsection-num">Section 3</div>
@@ -1305,7 +1306,7 @@ function renderResults() {
           <div class="s-rsection-body" style="margin-bottom:8px">${r.approvalPathway?.summary || ''}</div>
           <div class="s-timeline">${timelineItems}</div>
         </div>
- 
+
         <!-- SECTION 4: INFRASTRUCTURE READINESS -->
         <div class="s-rsection">
           <div class="s-rsection-num">Section 4</div>
@@ -1313,14 +1314,14 @@ function renderResults() {
           <div class="s-rsection-body" style="margin-bottom:8px">${r.infrastructureSummary || ''}</div>
           <div class="s-infra-grid">${infraItems}</div>
         </div>
- 
+
         <!-- SECTION 5: STAKEHOLDER CONSIDERATIONS -->
         <div class="s-rsection">
           <div class="s-rsection-num">Section 5</div>
           <h2 class="s-rsection-title">Stakeholder Considerations</h2>
           <div class="s-rsection-body">${r.stakeholderConsiderations || ''}</div>
         </div>
- 
+
         <!-- SECTION 6: NEXT STEPS -->
         <div class="s-rsection">
           <div class="s-rsection-num">Section 6</div>
@@ -1328,9 +1329,9 @@ function renderResults() {
           <div class="s-rsection-body" style="margin-bottom:20px">${r.nextStepsSummary || ''}</div>
           <div class="s-steps-list">${nextSteps}</div>
         </div>
- 
+
       </div>
- 
+
       <!-- SECTION 7: CTA -->
       <div class="s-cta-section">
         <div class="s-cta-eyebrow">Work with Siterra</div>
@@ -1339,11 +1340,11 @@ function renderResults() {
         <button class="s-cta-btn" onclick="window.location.href='https://siterra.co/contact'">Schedule a Consultation</button>
         <div class="s-cta-note">A copy of this assessment has been sent to ${formData.email}</div>
       </div>
- 
+
       ${renderFooter()}
     </div>`;
 }
- 
+
 function renderFooter() {
   return `
     <div class="s-footer">
@@ -1351,12 +1352,12 @@ function renderFooter() {
       <div class="s-footer-note">© ${new Date().getFullYear()} Siterra · siterra.co</div>
     </div>`;
 }
- 
+
 // ── PROMPT ────────────────────────────────────────────────────────────────────
 function buildPrompt() {
   const d = formData;
   return `You are a senior development intelligence analyst at Siterra with 15 years of institutional entitlement and feasibility experience. Generate a structured site assessment for this submission.
- 
+
 SUBMISSION DATA:
 - Name: ${d.firstName} ${d.lastName}
 - Role: ${d.role} at ${d.organization}
@@ -1378,9 +1379,9 @@ SUBMISSION DATA:
 - Power Proximity: ${d.powerProximity}
 - Utility Constraints: ${d.utilityConstraints}
 - Water Considerations: ${d.waterConsiderations}
- 
+
 Write with the authority and directness of a 15-year entitlement professional. Be specific and practical. Do not use filler language. Return ONLY valid JSON — no markdown, no backticks, no preamble.
- 
+
 {
   "overallSignal": "Positive" | "Conditional" | "Challenging",
   "entitlementComplexity": "Low" | "Moderate" | "High" | "Very High",
@@ -1421,19 +1422,19 @@ Write with the authority and directness of a 15-year entitlement professional. B
   ]
 }`;
 }
- 
+
 // ── SUBMIT & ANALYZE ──────────────────────────────────────────────────────────
 async function runAnalysis() {
   currentStep = 'loading';
   render();
- 
+
   loadingIdx = 0;
   loadingInterval = setInterval(() => {
     loadingIdx = (loadingIdx + 1) % LOADING_STEPS.length;
     const el = document.getElementById('s-lstep');
     if (el) el.textContent = LOADING_STEPS[loadingIdx];
   }, 1100);
- 
+
   try {
     const res = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST',
@@ -1448,20 +1449,20 @@ async function runAnalysis() {
         messages: [{ role: 'user', content: buildPrompt() }],
       }),
     });
- 
+
     const raw = await res.json();
     if (raw.error) throw new Error(raw.error.message);
     const text = (raw.content || []).map(b => b.text || '').join('');
     report = JSON.parse(text.replace(/```json|```/g, '').trim());
- 
+
     // Save to Supabase if configured
     saveToSupabase(report);
- 
+
     clearInterval(loadingInterval);
     currentStep = 'results';
     render();
     window.scrollTo(0, 0);
- 
+
   } catch (err) {
     clearInterval(loadingInterval);
     console.error('Analysis error:', err);
@@ -1470,14 +1471,14 @@ async function runAnalysis() {
     render();
   }
 }
- 
+
 // ── SUPABASE (optional) ───────────────────────────────────────────────────────
 async function saveToSupabase(reportData) {
   const SUPABASE_URL = 'YOUR_SUPABASE_URL_HERE';
   const SUPABASE_KEY = 'YOUR_SUPABASE_ANON_KEY_HERE';
- 
+
   if (SUPABASE_URL.includes('YOUR_') || SUPABASE_KEY.includes('YOUR_')) return;
- 
+
   try {
     await fetch(`${SUPABASE_URL}/rest/v1/assessments`, {
       method: 'POST',
@@ -1507,22 +1508,22 @@ async function saveToSupabase(reportData) {
     console.warn('Supabase save failed (non-fatal):', e);
   }
 }
- 
+
 // ── HANDLERS ──────────────────────────────────────────────────────────────────
 function attachHandlers() {
   const next = document.getElementById('s-next');
   const back = document.getElementById('s-back');
   const start = document.getElementById('s-start');
   const submit = document.getElementById('s-submit');
- 
+
   if (start) start.addEventListener('click', () => { currentStep = 'form-1'; render(); window.scrollTo(0,0); });
- 
+
   if (back) back.addEventListener('click', () => {
     const backMap = { 'form-2': 'form-1', 'form-3': 'form-2', 'form-4': 'form-3', 'form-5': 'form-4' };
     currentStep = backMap[currentStep] || 'landing';
     render(); window.scrollTo(0,0);
   });
- 
+
   if (next) next.addEventListener('click', () => {
     // Save current step fields
     if (currentStep === 'form-1') {
@@ -1562,7 +1563,7 @@ function attachHandlers() {
     }
     render(); window.scrollTo(0,0);
   });
- 
+
   if (submit) submit.addEventListener('click', () => {
     set('powerProximity', document.getElementById('f-power').value);
     set('utilityConstraints', document.getElementById('f-utility').value);
@@ -1570,12 +1571,12 @@ function attachHandlers() {
     runAnalysis();
   });
 }
- 
+
 // ── INIT ──────────────────────────────────────────────────────────────────────
 render();
- 
+
 })();
 </script>
- 
+
 </body>
 </html>
